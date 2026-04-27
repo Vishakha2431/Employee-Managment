@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employees</title>
+
+<style>
+body{
+    background:black;
+    color:white;
+    font-family:Arial;
+    padding:30px;
+}
+
+form{
+    display:flex;
+    gap:40px;
+    align-items:end;
+    flex-wrap:wrap;
+}
+
+.box{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+input{
+    width:260px;
+    padding:10px;
+    background:black;
+    color:white;
+    border:1px solid white;
+}
+
+button{
+    padding:10px 25px;
+    cursor:pointer;
+}
+
+#msg{
+    margin-top:20px;
+    font-size:22px;
+}
+
+#list{
+    margin-top:25px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>New Employees</h1>
+
+<form>
+
+<div class="box">
+<label>Enter Name</label>
+<input type="text" id="name" placeholder="Enter Name">
+</div>
+
+<div class="box">
+<label>Enter Profession</label>
+<input type="text" id="prof" placeholder="Enter Profession">
+</div>
+
+<div class="box">
+<label>Enter Age</label>
+<input type="number" id="age" placeholder="Enter Age">
+</div>
+
+<button type="button" id="btn">Add User</button>
+
+</form>
+
+<p id="msg"></p>
+
+<div id="list">
+<h2>Added Employees</h2>
+<p>You have 0 Employees Added</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
